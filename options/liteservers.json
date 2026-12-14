@@ -1,7 +1,7 @@
 {
   "primaryservers": [
-    "https://lightd1.pirate.black:443/",
-    "https://piratelightd.cryptoforge.cc:443/"
+    "https://lightwalletd2.cryptoforge.cc:443/",
+    "https://lightd1.pirate.black:443/"
   ],
   "backupservers": [
     "https://piratelightd1.cryptoforge.cc:443/",
